@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Birthday Qalil 💙</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;background:linear-gradient(135deg,#0c4a6e 0%,#0369a1 40%,#0ea5e9 100%);display:flex;align-items:center;justify-content:center;padding:2rem 1rem;font-family:'DM Sans',sans-serif;position:relative;overflow:hidden}
+.bg-circles span{position:absolute;border-radius:50%;opacity:0.07;background:white;animation:drift 8s ease-in-out infinite}
+.bg-circles span:nth-child(1){width:300px;height:300px;top:-80px;left:-80px}
+.bg-circles span:nth-child(2){width:200px;height:200px;bottom:-60px;right:-40px;animation-delay:2s}
+.bg-circles span:nth-child(3){width:150px;height:150px;top:40%;left:5%;animation-delay:4s}
+@keyframes drift{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-20px) scale(1.05)}}
+.stars{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none}
+.star{position:absolute;width:3px;height:3px;background:white;border-radius:50%;opacity:0;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0}50%{opacity:0.6}}
+.card{background:white;border-radius:28px;max-width:560px;width:100%;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,0.25);animation:cardIn 0.8s cubic-bezier(0.16,1,0.3,1) forwards;opacity:0;transform:translateY(40px)}
+@keyframes cardIn{to{opacity:1;transform:translateY(0)}}
+.top-banner{background:linear-gradient(135deg,#0c4a6e,#0369a1,#0ea5e9);padding:2.5rem 2rem 3.5rem;text-align:center;position:relative}
+.top-banner h1{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:600;color:white;line-height:1;letter-spacing:-1px}
+.sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:#bae6fd;margin-top:0.3rem;animation:fadeSlide 1s ease 0.4s forwards;opacity:0;transform:translateY(10px)}
+@keyframes fadeSlide{to{opacity:1;transform:translateY(0)}}
+.badge-row{display:flex;justify-content:center;gap:8px;margin-top:1.2rem}
+.badge{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:20px;padding:4px 14px;font-size:10px;color:#e0f2fe;letter-spacing:1.5px;text-transform:uppercase;font-weight:500}
+.wave{position:absolute;bottom:0;left:0;right:0}
+.body{padding:2.5rem 2.5rem 2rem}
+.greeting{font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:#0369a1;font-weight:600;margin-bottom:1.5rem;display:flex;align-items:center;gap:8px}
+.greeting::after{content:'';flex:1;height:1px;background:linear-gradient(to right,#bae6fd,transparent)}
+.letter p{font-size:0.95rem;line-height:2;color:#334155;font-weight:300;margin-bottom:1.1rem}
+.pull-quote{background:linear-gradient(135deg,#f0f9ff,#e0f2fe);border-left:3px solid #0ea5e9;border-radius:0 12px 12px 0;padding:1rem 1.2rem;margin:1.5rem 0}
+.pull-quote p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.15rem;color:#0369a1;font-weight:400;line-height:1.7;margin:0}
+.sign-section{padding:1.5rem 2.5rem 2rem;border-top:0.5px solid #e0f2fe;display:flex;align-items:center;justify-content:space-between}
+.signature .from{font-size:0.75rem;color:#94a3b8;letter-spacing:1px;text-transform:uppercase;margin-bottom:3px}
+.signature .name{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:#0369a1;font-weight:600}
+.hc{display:flex;gap:4px;align-items:flex-end}
+.hc svg{animation:heartbeat 1.5s ease-in-out infinite}
+.hc svg:nth-child(2){animation-delay:0.2s}
+.hc svg:nth-child(3){animation-delay:0.4s}
+@keyframes heartbeat{0%,100%{transform:scale(1)}30%{transform:scale(1.2)}}
+.footer{background:#0c4a6e;padding:0.9rem 2.5rem;display:flex;align-items:center;justify-content:space-between}
+.footer span{font-size:10px;color:#38bdf8;letter-spacing:2.5px;text-transform:uppercase;font-weight:500}
+.fdots{display:flex;gap:5px}
+.fdots div{width:5px;height:5px;border-radius:50%;background:#38bdf8}
+.fdots div:nth-child(1){opacity:0.4}.fdots div:nth-child(2){opacity:0.7}.fdots div:nth-child(3){opacity:1}
+</style>
+</head>
+<body>
+<div class="bg-circles"><span></span><span></span><span></span></div>
+<div class="stars" id="stars"></div>
+<div class="card">
+  <div class="top-banner">
+    <h1>Happy Birthday</h1>
+    <div class="sub">to my one &amp; only, Qalil</div>
+    <div class="badge-row"><div class="badge">Always</div><div class="badge">&amp; Forever</div></div>
+    <svg class="wave" viewBox="0 0 560 40" preserveAspectRatio="none" style="height:40px">
+      <path d="M0,20 C140,40 420,0 560,20 L560,40 L0,40 Z" fill="white"/>
+    </svg>
+  </div>
+  <div class="body">
+    <div class="greeting">Hey Babe</div>
+    <div class="letter">
+      <p>I just want you to know — you're kinda unique. Like genuinely, what we have is different. Something I've never experienced before. The way you make me feel, the way things just click between us — I can't explain it, I just know it's real.</p>
+      <div class="pull-quote"><p>"Even in those moments, I know you're mine and I got you. That never changes."</p></div>
+      <p>And yeah, sometimes things get hard. Sometimes the peace we have gets tested. But that's us — we push through. We don't quit on each other.</p>
+      <p>We're gonna be fine. We're gonna move through everything together — through every storm, every dark moment, and come out the other side stronger. That's just us.</p>
+      <p>So on your birthday babe, just know — I see you, I love you, and wherever life takes us, we're going there together.</p>
+    </div>
+  </div>
+  <div class="sign-section">
+    <div class="signature">
+      <div class="from">From</div>
+      <div class="name">Your Boyfriend 💙</div>
+    </div>
+    <div class="hc">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="#bae6fd"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#38bdf8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="#0ea5e9"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+    </div>
+  </div>
+  <div class="footer">
+    <span>always &amp; forever</span>
+    <div class="fdots"><div></div><div></div><div></div></div>
+  </div>
+</div>
+<script>
+const s=document.getElementById('stars');
+for(let i=0;i<30;i++){const el=document.createElement('div');el.className='star';el.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;animation-delay:'+Math.random()*4+'s;animation-duration:'+(2+Math.random()*3)+'s';s.appendChild(el)}
+</script>
+</body>
+</html>
